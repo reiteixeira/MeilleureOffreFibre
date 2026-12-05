@@ -24,7 +24,7 @@ export const BoxOption = ({ icon, label }: BoxOptionProps) => {
   return (
     <button
       type="button"
-      className="items-center bg-white caret-transparent gap-x-2 flex flex-col min-h-[auto] min-w-[auto] outline-[3px] gap-y-2 no-underline border border-gray-200 px-3 py-4 rounded-xl border-2 hover:border-orange-500/50"
+      className="flex min-h-[104px] min-w-0 flex-col items-center justify-center gap-2 rounded-xl border-2 border-gray-200 bg-white px-2 py-3 text-center hover:border-orange-500/50 sm:min-h-[112px] sm:px-3"
     >
       <span className="text-gray-500 block">
         <svg
@@ -34,13 +34,13 @@ export const BoxOption = ({ icon, label }: BoxOptionProps) => {
           strokeWidth="1.75"
           strokeLinecap="round"
           strokeLinejoin="round"
-          className="h-9 w-9 md:h-10 md:w-10"
+          className="h-9 w-9 sm:h-10 sm:w-10"
           aria-hidden="true"
         >
           {iconContent[icon]}
         </svg>
       </span>
-      <span className="box-border caret-transparent block text-xs font-semibold leading-[15px] min-h-[auto] min-w-[auto] outline-[3px] no-underline md:text-sm md:leading-5">
+      <span className="text-xs font-semibold leading-4 sm:text-sm sm:leading-5">
         {label}
       </span>
     </button>

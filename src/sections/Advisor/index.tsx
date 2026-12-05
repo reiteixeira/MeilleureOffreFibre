@@ -12,8 +12,8 @@ const PhoneIcon = () => (
 
 export const Advisor = () => {
   return (
-    <section className="mx-auto w-full max-w-[1150px] px-5 py-8 md:px-0 md:py-10">
-      <div className="grid items-center gap-8 md:grid-cols-2 md:gap-10">
+    <section className="mx-auto w-full max-w-[1150px] px-5 py-8 md:px-6 md:py-10 xl:px-0">
+      <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-10">
         <div className="flex min-w-0 flex-col">
           <h2 className="text-[27px] font-bold leading-tight text-blue-950 md:text-[32px]">
             {"Un conseiller vous accompagne"}

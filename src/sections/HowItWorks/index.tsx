@@ -6,7 +6,7 @@ export const HowItWorks = () => {
       <h2 className="box-border caret-transparent text-white text-2xl font-extrabold tracking-[0.6px] leading-8 outline-[3px] text-center no-underline uppercase md:text-3xl md:tracking-[0.75px] md:leading-9">
         {"Comment ça marche ?"}
       </h2>
-      <div className="box-border caret-transparent gap-x-6 grid grid-cols-none max-w-screen-lg outline-[3px] gap-y-6 no-underline mt-10 mx-auto px-4 md:grid-cols-[repeat(3,minmax(0px,1fr))] md:px-0">
+      <div className="box-border caret-transparent gap-x-6 grid grid-cols-none max-w-screen-lg outline-[3px] gap-y-6 no-underline mt-10 mx-auto px-4 lg:grid-cols-[repeat(3,minmax(0px,1fr))] lg:px-0">
         <StepCard
           stepNumber="01"
           icon="form"

@@ -12,7 +12,7 @@ export const Benefits = () => {
       <p className="box-border caret-transparent text-gray-600 text-lg leading-7 max-w-2xl outline-[3px] text-center no-underline mt-3 mx-auto md:text-base md:leading-6">
         {"Nous analysons votre situation pour vous proposer uniquement les offres qui vous correspondent vraiment."}
       </p>
-      <div className="box-border caret-transparent gap-x-6 grid grid-cols-[repeat(1,minmax(0,1fr))] outline-[3px] gap-y-6 no-underline mt-10 md:grid-cols-[repeat(3,minmax(0,1fr))]">
+      <div className="box-border caret-transparent gap-x-6 grid grid-cols-[repeat(1,minmax(0,1fr))] outline-[3px] gap-y-6 no-underline mt-10 lg:grid-cols-[repeat(3,minmax(0,1fr))]">
         <BenefitCard
           icon="speed"
           title="Internet ultra-rapide"
